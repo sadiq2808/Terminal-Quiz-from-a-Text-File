@@ -1,0 +1,16 @@
+What is the extension of Python files?|.py,py
+Which keyword defines a function?|def,def keyword
+Which data type stores True or False?|bool,boolean
+Which function displays output?|print,print()
+What symbol is used for comments?|#,hash
+Which keyword creates a loop over a sequence?|for,for loop
+Which keyword is used for conditional statements?|if,if statement
+Which function returns the length of a list?|len,len()
+Which operator is used for exponentiation?|**,double asterisk
+Which keyword returns a value from a function?|return,return keyword
+Which keyword is used to import a module?|import,from
+Which data type stores multiple items in order?|list,tuple
+Which method adds an item to a list?|append,append()
+Which function gets input from the user?|input,input()
+Which operator checks equality?|==,equality operator
+What is the keyword used to define a class?|class,class keyword

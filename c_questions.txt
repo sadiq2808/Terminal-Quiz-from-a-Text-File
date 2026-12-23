@@ -1,0 +1,16 @@
+Who created the C programming language?|Dennis Ritchie
+Which header file is used for printf and scanf?|stdio.h
+Which function is the starting point of a C program?|main
+Which function prints output?|printf
+Which function reads input?|scanf
+Which symbol ends a statement?|Semicolon
+Which data type stores whole numbers?|int
+Which data type stores characters?|char
+Which data type stores decimal numbers?|float
+Which symbol is used to access the address of a variable?|&
+Which symbol is used to declare a pointer?|*
+Which loop executes while a condition is true?|while
+Which keyword defines a constant variable?|const
+Which operator checks equality?|==
+Which function calculates string length?|strlen
+Which header file provides string functions?|string.h

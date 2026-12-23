@@ -1,0 +1,16 @@
+Who developed Java?|Sun Microsystems
+What is Java?|A programming language
+Which keyword declares a class?|class
+Which method is the entry point of a Java application?|main
+Which keyword creates an object?|new
+Which data type stores whole numbers?|int
+Which data type stores true or false?|boolean
+Which keyword declares a constant?|final
+Which keyword is used for inheritance?|extends
+Which keyword implements an interface?|implements
+Which symbol ends a Java statement?|Semicolon
+Which keyword handles exceptions?|try
+Which block handles an exception?|catch
+Which keyword creates a loop?|for
+Which keyword defines a method's return type when it returns nothing?|void
+What does JVM stand for?|Java Virtual Machine

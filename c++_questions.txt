@@ -1,0 +1,16 @@
+What does C++ mean?|An extension of the C programming language
+Which header file is commonly used for input and output?|iostream
+Which object is used to print output?|cout
+Which object is used to read input?|cin
+Which operator is used with cout?|<<
+Which operator is used with cin?|>>
+Which keyword creates a class?|class
+Which keyword creates an object dynamically?|new
+Which concept allows code reuse between classes?|Inheritance
+Which concept hides internal implementation details?|Encapsulation
+Which keyword defines a constant?|const
+Which data type stores true or false?|bool
+Which keyword is used to define a function with no return value?|void
+Which loop executes at least once?|do while
+Which operator accesses a class member through an object?|.
+What is the standard namespace commonly used in C++?|std

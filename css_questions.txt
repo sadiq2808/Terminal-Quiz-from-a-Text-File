@@ -1,0 +1,16 @@
+What does CSS stand for?|Cascading Style Sheets
+What is CSS used for?|Styling web pages
+Which property changes text color?|color
+Which property changes background color?|background-color
+Which property changes text size?|font-size
+Which property makes text bold?|font-weight
+Which property aligns text?|text-align
+Which selector selects an element by ID?|#id
+Which selector selects elements by class?|.class
+Which symbol selects an HTML element by tag name?|Element name
+Which property changes the font?|font-family
+Which property adds space inside an element?|padding
+Which property adds space outside an element?|margin
+Which property adds a border?|border
+Which CSS layout system uses rows and columns?|Grid
+Which property controls an element's display behavior?|display

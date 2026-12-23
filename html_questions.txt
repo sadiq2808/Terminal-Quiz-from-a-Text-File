@@ -1,0 +1,16 @@
+iWhat does HTML stand for?|HyperText Markup Language
+What is HTML used for?|Creating the structure of web pages
+Which tag creates a heading?|h1
+Which tag creates a paragraph?|p
+Which tag creates a link?|a
+Which attribute specifies a link URL?|href
+Which tag displays an image?|img
+Which attribute specifies an image source?|src
+Which tag creates a line break?|br
+Which tag creates an unordered list?|ul
+Which tag creates an ordered list?|ol
+Which tag creates a list item?|li
+Which tag creates a table?|table
+Which tag creates a form?|form
+Which tag creates a text input?|input
+Which tag defines the title of a web page?|title
